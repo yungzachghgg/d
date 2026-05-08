@@ -1,0 +1,19 @@
+{
+  "name": "video-site",
+  "version": "2.0.0",
+  "description": "Porn site with user auth and posting",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.4.3",
+    "express-session": "^1.18.0",
+    "bcryptjs": "^2.4.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
